@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "plugin_api": 2,
   "publisher": "yourname",
-  "license": "MIT",
+  "license": "LicenseRef-MITNC-1.0",
   "description": "A minimal Maintune Plugin API v2 template.",
   "maintune": { "min_version": "0.1.0" },
   "runtime": { "default": "isolated", "supported": ["isolated"] },
