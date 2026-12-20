@@ -19,7 +19,7 @@
    python build_mtp.py
    ```
 
-默认输出为 `dist/hello-plugin.mtp`，也可以传入输出路径。构建只打包固定清单中的 manifest、README、MITNC-1.0 许可、依赖说明和源码；不会打包测试、缓存或本地数据。
+默认输出为 `dist/hello-plugin.mtp`，也可以传入输出路径。构建只打包固定清单中的 manifest、README、MIT 许可、依赖说明和源码；不会打包测试、缓存或本地数据。
 
 ## 在 Maintune 中安装
 
@@ -36,7 +36,7 @@
 - `src/main.py`：SDK 公共 API 插件入口。
 - `build_mtp.py`：生成时间戳固定的可复现 `.mtp` ZIP 包。
 - `tests/`：无需网络、数据库或 Core 服务的离线测试。
-- `LICENSE`：MITNC-1.0 license，Copyright mcxianyujun。复制模板时请按需更新版权人。
+- `LICENSE`：MIT License，Copyright mcxianyujun。复制模板时请按需更新版权人。
 
 ## English
 
@@ -46,7 +46,7 @@ Copy this directory, then edit `id`, `name`, `publisher`, version, and descripti
 
 Install the public SDK with `python -m pip install git+https://github.com/mcxianyujun/maintune-plugin-sdk.git`. Alternatively, build a compatible wheel from Maintune's `sdk/maintune_plugin_sdk` directory with `python -m pip wheel --no-deps --wheel-dir dist .`. Run offline checks with `python -m unittest discover -s tests -v`, then build an installable package with `python build_mtp.py`. The default output is `dist/hello-plugin.mtp`; an alternate output path can be passed as an argument. The builder includes only the explicit package files, so tests, caches, and local data stay out of the archive.
 
-The public SDK requires Python 3.12 or newer. Maintune stages the SDK into the isolated plugin environment. This template has no third-party runtime dependencies. The MITNC-1.0 license names mcxianyujun as its initial copyright holder; update it when publishing your own derivative.
+The public SDK requires Python 3.12 or newer. Maintune stages the SDK into the isolated plugin environment. This template has no third-party runtime dependencies. The MIT license names mcxianyujun as its initial copyright holder; update it when publishing your own derivative.
 
 ## Install in Maintune
 
